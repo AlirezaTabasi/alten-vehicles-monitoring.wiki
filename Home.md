@@ -1,1 +1,1 @@
-Welcome to the Alten-vehicles-monitoring **wiki**!
+Welcome to the Alten-vehicles-monitoring wiki!
